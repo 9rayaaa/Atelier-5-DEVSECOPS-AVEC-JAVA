@@ -1,0 +1,8 @@
+openjdk version "21.0.12.1" 2026-08-18
+OpenJDK Runtime Environment (build 21.0.12.1+1-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.12.1+1-1-deb13u1-Debian, mixed mode, sharing)
+git version 2.47.3
+mvn: non installé
+trivy: non installé
+codeql: non installé
+curl: (6) Could not resolve host: repo.maven.apache.org

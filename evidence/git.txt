@@ -1,0 +1,8 @@
+* 39684ae (test/security-regression) Lab: security regression
+* 97d087c (HEAD -> fix/admin-access) Add CodeQL static analysis
+* 5dd8e9f Remove vulnerable dependency
+* bf2b4c5 Lab: add vulnerable dependency
+* f658019 Fix admin role authorization
+* e06ad0f (main) Initial DevSecOps project
+
+## fix/admin-access

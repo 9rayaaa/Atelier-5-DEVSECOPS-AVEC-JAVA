@@ -1,0 +1,10 @@
+main: .authenticated()
+fix/admin-access: .hasRole("ADMIN")
+test/security-regression: .authenticated()
+OK - Les quatre tests JUnit sont inchangés.
+fix/admin-access~2: commons-text = ['1.9']
+fix/admin-access: commons-text = absent des dependances directes
+OK - devsecops.yml : YAML valide, jobs = ci-tests, security-scan
+OK - codeql.yml : YAML valide, jobs = analyze
+OK - Trivy : seuil HIGH,CRITICAL ; exit-code 1.
+Analyse statique locale uniquement ; aucun test JUnit execute.

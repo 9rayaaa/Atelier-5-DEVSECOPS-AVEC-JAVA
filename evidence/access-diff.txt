@@ -1,0 +1,13 @@
+diff --git a/src/main/java/ma/enset/devsecops/SecurityConfig.java b/src/main/java/ma/enset/devsecops/SecurityConfig.java
+index 00fcf0a..9583a6c 100644
+--- a/src/main/java/ma/enset/devsecops/SecurityConfig.java
++++ b/src/main/java/ma/enset/devsecops/SecurityConfig.java
+@@ -14,7 +14,7 @@ public class SecurityConfig {
+         return http
+             .authorizeHttpRequests(auth -> auth
+                 .requestMatchers("/api/public").permitAll()
+-                .requestMatchers("/api/admin/**").authenticated()
++                .requestMatchers("/api/admin/**").hasRole("ADMIN")
+                 .anyRequest().denyAll()
+             )
+             .httpBasic(Customizer.withDefaults())
